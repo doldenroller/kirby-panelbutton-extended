@@ -1,6 +1,6 @@
 # Kirby Panelbutton Extended Plugin
 
-<img width="100%" height="auto" alt="Kirby CMS buttons field to open URLs in a new tab or trigger webhooks" src="screenshot.png" />
+<img width="100%" height="auto" alt="Kirby CMS buttons field to open URLs in a new tab or trigger webhooks" src="screenshot.jpg" />
 
 A custom Kirby Panel field that features a button. This button can be used to either open a URL in a new tab or to trigger a URL or a webhook, providing feedback on success or error.
 
