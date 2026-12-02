@@ -3,7 +3,7 @@
   "description": "Kirby button to open or trigger URL or a webhook within the panel",
   "license": "MIT",
   "type": "kirby-plugin",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "authors": [
     {
       "name": "Doldenroller",
@@ -11,13 +11,13 @@
     }
   ],
   "keywords": [
-    "kirby5",
-    "kirby5-cms",
-    "kirby5-plugin",
-    "kirby5-panelfield"
+    "kirby6",
+    "kirby6-cms",
+    "kirby6-plugin",
+    "kirby6-panelfield"
   ],
   "require": {
-    "php": ">=8.2.0",
+    "php": ">=8.3.0",
     "getkirby/composer-installer": "^1.1"
   }
 }
