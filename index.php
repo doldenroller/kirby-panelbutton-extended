@@ -1,9 +1,18 @@
 <?php
 
-use Kirby\Cms\App as Kirby;
-use Kirby\Toolkit\I18n;
+use Doldenroller\PanelButton\PanelButtonField;
+
+load([
+    'Doldenroller\PanelButton\PanelButtonField' => 'classes/PanelButton.php'
+], __DIR__);
+
 
 Kirby::plugin('doldenroller/k-panel-button', [
+  'fields' => [
+    'panelbutton' => PanelButtonField::class
+  ]
+
+/*
     'fields' => [
         'panelbutton' => [
             'props' => [
@@ -28,4 +37,5 @@ Kirby::plugin('doldenroller/k-panel-button', [
             ],
         ],
     ],
+*/
 ]);

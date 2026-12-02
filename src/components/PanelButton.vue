@@ -31,9 +31,17 @@ export default {
     dialog: Boolean,
     dialogtext: String,
     redirect: String,
-    isLoading: true,
-    hasError: false,
+    isLoading: Boolean,
+    hasError: Boolean,
   },
+
+  data() {
+    return {
+      isLoading: [],
+      hasError: []
+    };
+  },
+
   methods: {
     onClick() {
 
@@ -83,5 +91,10 @@ export default {
 
     }, // end onClick
   },
+  created() {
+    this.hasError = false;
+    this.isLoading = false;
+  }
+
 };
 </script>

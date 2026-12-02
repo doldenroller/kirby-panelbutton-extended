@@ -8,7 +8,7 @@ The extensions adds a optional confirmation dialog before the action is triggere
 
 ## Installation
 
-Requires PHP 8.1 and Kirby 4.0.0 or higher.
+Requires PHP 8.3 and Kirby 6.0.0 or higher.
 
 Just download/clone this repo into `site/plugins` of your Kirby project.
 
@@ -72,6 +72,9 @@ You can use all Icons from the Kirby UI. The themes are based on the Info sectio
 ```
 npm run dev
 ```
+
+## Older Versions
+- For Kirby 4/5 please use [v1.0.0](https://github.com/doldenroller/kirby-panelbutton-extended/releases/tag/v1.0.0)
 
 ## Credit
 
